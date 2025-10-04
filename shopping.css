@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto Slab", serif;
+}
+body{
+    margin:60px;
+}
+.container{
+    text-align: left;
+}
+.games{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.game{
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    padding: 10px 10px;
+}
+.game:hover{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.image{
+    width: 300px;
+    border-radius: 12px;
+    height: 200px;
+}
